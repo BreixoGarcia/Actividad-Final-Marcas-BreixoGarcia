@@ -1,0 +1,328 @@
+
+
+   * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eeeeee; 
+    color: #333333;           
+    line-height: 1.8;         
+}
+
+.contenedor-main {
+    width: 100%;               
+    background-color: #fdfdfd; 
+    display: flex;
+    flex-direction: column;    
+}
+
+/* Regla vital para que las imágenes bo me rompan la página */
+img {
+    max-width: 100%;     
+    height: auto;        
+    object-fit: cover;   
+}
+
+
+
+
+.header {
+    padding: 40px 20px;
+    background-color: #2d5a27; 
+    color: #ffffff;           
+    text-align: center;
+}
+
+/* Menú fijo (Sticky) */
+.menu {
+    background-color: #3e7a37; 
+    border-bottom: 5px solid #e76f51; 
+    position: sticky;  
+    top: 0;            
+    z-index: 1000;     
+}
+
+.menu ul {
+    list-style: none;         
+    display: flex;            
+    justify-content: center;  
+    flex-wrap: wrap;          
+}
+
+.menu ul li a {
+    display: block;
+    padding: 15px 25px;
+    color: #ffffff;
+    text-decoration: none;    
+    font-weight: bold;
+    transition: background-color 0.3s; 
+}
+
+.menu ul li a:hover {
+    background-color: #e76f51; 
+}
+
+
+
+/* Menú desplegable */
+.menu ul li.menu-desplegable {
+    position: relative;
+}
+
+.menu ul li .sub-menu {
+    display: none;              
+    position: absolute;         
+    top: 100%;                  
+    left: 0;
+    background-color: #2d5a27;  
+    min-width: 220px;           
+    z-index: 100;               
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); 
+}
+
+.menu ul li .sub-menu li {
+    width: 100%;                
+    border-bottom: 1px solid #3e7a37; 
+}
+
+.menu ul li .sub-menu li:last-child {
+    border-bottom: none;        
+}
+
+.menu ul li.menu-desplegable:hover .sub-menu {
+    display: block;             
+}
+
+
+
+
+
+.area-central {
+    display: flex;
+    justify-content: center; 
+    width: 100%;
+}
+
+.contenedor-contacto-completo {
+    max-width: 900px; 
+    margin: 0 auto;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+.encabezado-seccion {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #2d5a27; 
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* Tarjetas de contacto */
+.seccion-contacto-directo {
+    margin-bottom: 60px;
+}
+
+.tarjetas-contacto {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.tarjetas-contacto .tarjeta {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+    transition: transform 0.3s ease;
+}
+
+.tarjetas-contacto .tarjeta:hover {
+    transform: translateY(-5px); /* Efecto de elevación */
+    border-color: #e76f51; 
+}
+
+.tarjeta .icono {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.tarjeta h4 {
+    color: #2d5a27; 
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tarjeta p {
+    margin: 5px 0;
+    color: #666666;
+    font-size: 0.95rem;
+}
+
+/* Formulario */
+.contenedor-formulario {
+    padding-top: 40px;
+    border-top: 1px solid #dddddd;
+}
+
+.formulario-campamento {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05); 
+}
+
+.formulario-campamento fieldset {
+    border: 2px solid #dddddd;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+}
+
+.formulario-campamento legend {
+    font-weight: bold;
+    color: #2d5a27;
+    padding: 0 10px;
+    font-size: 1.1rem;
+}
+
+.grupo-input {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column; 
+}
+
+.grupo-input label {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #444444;
+}
+
+/* Estilos de las cajas de texto */
+.formulario-campamento input[type="text"],
+.formulario-campamento input[type="date"],
+.formulario-campamento input[type="email"],
+.formulario-campamento input[type="tel"],
+.formulario-campamento select,
+.formulario-campamento textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-family: inherit; 
+    font-size: 1rem;
+}
+
+.formulario-campamento input:focus,
+.formulario-campamento select:focus,
+.formulario-campamento textarea:focus {
+    outline: none; 
+    border-color: #e76f51; 
+    box-shadow: 0 0 5px rgba(231, 111, 81, 0.3);
+}
+
+/* Estilos de Radio Buttons y Checkboxes */
+.opciones-radio, .opciones-checkbox {
+    display: flex;
+    gap: 20px;
+    flex-direction: row; 
+    align-items: center;
+}
+
+.opciones-radio label, .opciones-checkbox label {
+    font-weight: normal; 
+    cursor: pointer;     
+}
+
+/* Botón de envío final */
+.boton-enviar-formulario {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px 20px;
+    background-color: #e76f51; 
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 4px;        
+    font-size: 1.2rem;
+    cursor: pointer;
+    border: none; 
+    transition: background-color 0.3s;
+}
+
+.boton-enviar-formulario:hover {
+    background-color: #d65a31; 
+}
+
+
+/* Footer */
+.pie-pagina {
+    background-color: #2d5a27; 
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+/* Parte responsive */
+@media (max-width: 850px) {
+    .menu ul li .sub-menu {
+        position: static;
+        box-shadow: none;
+    }
+    
+    /* Apila las tarjetas de contacto una encima de otra */
+    .tarjetas-contacto {
+        flex-direction: column;
+    }
+    
+    .tarjetas-contacto .tarjeta {
+        padding: 20px;
+    }
+
+    .formulario-campamento {
+        padding: 20px; 
+    }
+}
+
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 1.5rem; 
+    }
+    
+   
+    .menu ul {
+        flex-direction: column; 
+    }
+    
+    .menu ul li {
+        width: 100%; 
+        text-align: center;
+        border-bottom: 1px solid #4a9142; 
+    }
+    
+    .menu ul li:last-child {
+        border-bottom: none;
+    }
+
+    .formulario-campamento fieldset {
+        padding: 10px; 
+    }
+
+    
+    .opciones-radio {
+        flex-direction: column; 
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
